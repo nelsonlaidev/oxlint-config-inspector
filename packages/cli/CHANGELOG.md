@@ -1,3 +1,9 @@
+## oxlint-config-inspector@1.1.12
+
+### Update builtin rule docs for Oxlint 1.96.0
+
+Builtin rule descriptions and documented default options are regenerated against the Oxlint 1.96.0 rule set.
+
 ## oxlint-config-inspector@1.1.11
 
 ### Update builtin rule docs for Oxlint 1.95.0
