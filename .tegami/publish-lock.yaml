@@ -1,6 +1,6 @@
 core:changelogs:
-  - content: "---\npackages:\n  npm:@oxlint-config-inspector/core:\n    type: patch\n  npm:oxlint-config-inspector:\n    type: patch\n---\n\n### Update builtin rule docs for Oxlint 1.97.0\n\nBuiltin rule descriptions and documented default options are regenerated against the Oxlint 1.97.0 rule set.\n"
-    filename: 2026-12-09-f27baf.md
+  - content: "---\npackages:\n  npm:@oxlint-config-inspector/core:\n    type: patch\n  npm:oxlint-config-inspector:\n    type: patch\n---\n\n### Update builtin rule docs for Oxlint 1.100.0\n\nBuiltin rule descriptions and documented default options are regenerated against the Oxlint 1.100.0 rule set.\n"
+    filename: 2026-12-30-8d2292.md
     v: 0.0.0
 core:packages:
   - id: npm:@oxlint-config-inspector/root
@@ -8,15 +8,15 @@ core:packages:
   - id: npm:@oxlint-config-inspector/app
     updated: false
   - changelogIds:
-      - 2026-12-09-f27baf.md
-    id: npm:oxlint-config-inspector
+      - 2026-12-30-8d2292.md
+    id: npm:@oxlint-config-inspector/core
     updated: true
   - changelogIds:
-      - 2026-12-09-f27baf.md
-    id: npm:@oxlint-config-inspector/core
+      - 2026-12-30-8d2292.md
+    id: npm:oxlint-config-inspector
     updated: true
 npm:packages:
   - id: npm:@oxlint-config-inspector/root
   - id: npm:@oxlint-config-inspector/app
-  - id: npm:oxlint-config-inspector
   - id: npm:@oxlint-config-inspector/core
+  - id: npm:oxlint-config-inspector
